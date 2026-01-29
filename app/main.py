@@ -5,7 +5,7 @@ from google.cloud import pubsub_v1
 from googleapiclient.discovery import build
 from flask import Request
 
-# Load config.yaml
+# Load config.yaml archivo de configuración
 with open("config.yaml") as f:
     config = yaml.safe_load(f)
 
