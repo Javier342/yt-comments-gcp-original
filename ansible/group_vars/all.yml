@@ -1,4 +1,4 @@
-project_id: "<<PROJECT_ID>>"
+project_id: "yt-comments-484921"
 region: "us-central1"
-cf_sa_email: "cloud-fn-sa@<<PROJECT_ID>>.iam.gserviceaccount.com"
-bucket: "yt-raw-comments-<<DIGITS_IN_PROJECT_ID>>"
+cf_sa_email: "cloud-fn-sa@yt-comments-484921.iam.gserviceaccount.com"
+bucket: "yt-raw-comments-yt-comments-484921"

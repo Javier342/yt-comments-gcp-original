@@ -1,5 +1,5 @@
 variable "project_id" { 
-  default = "<<PROJECT_ID>>" 
+  default = "yt-comments-484921" 
 } 
 
 variable "region" { 

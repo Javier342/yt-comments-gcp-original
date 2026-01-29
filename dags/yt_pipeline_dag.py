@@ -23,7 +23,7 @@ dag = DAG(
 
 # Step 1: Trigger the ingestion Cloud Function (public HTTPS call)
 def trigger_ingest_fn():
-    url = "https://asia-south1-<<PROJECT_ID>>.cloudfunctions.net/yt-ingestion-fn"
+    url = "https://us-central1-yt-comments-484921.cloudfunctions.net/yt-ingestion-fn"
     try:
         response = requests.post(url, json={"trigger": "airflow"})
         response.raise_for_status()

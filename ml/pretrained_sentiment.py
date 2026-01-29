@@ -8,7 +8,7 @@ def main():
     # Fetch latest comments
     query = """
     SELECT comment_id, comment_text
-    FROM `<<PROJECT_ID>>.youtube_comments.comments`
+    FROM `yt-comments-484921.youtube_comments.comments`
     LIMIT 100
     """
     comments = bq_client.query(query).result()
@@ -29,7 +29,7 @@ def main():
         })
 
     # Write results back to BigQuery
-    table_id = "<<PROJECT_ID>>.youtube_comments.sentiment"
+    table_id = "yt-comments-484921.youtube_comments.sentiment"
     bq_client.insert_rows_json(table_id, rows_to_insert)
     print(f"Inserted {len(rows_to_insert)} rows with sentiment scores")
 

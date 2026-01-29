@@ -1,5 +1,5 @@
-project_id: "<<PROJECT_ID>>"
-bucket: "yt-raw-comments-<<PROJECT_ID>>"
+project_id: "yt-comments-484921"
+bucket: "yt-raw-comments-yt-comments-484921"
 pubsub_topic: "yt-comments-topic"
 bq_dataset: "youtube_comments"
 bq_table: "comments"

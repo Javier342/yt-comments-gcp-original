@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        PROJECT_ID = '<<PROJECT_ID>>'
+        PROJECT_ID = 'yt-comments-484921'
     }
 
     stages {
